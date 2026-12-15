@@ -10,7 +10,7 @@ importers:
     dependencies:
       js-yaml:
         specifier: ^5.2.2
-        version: 5.5.0
+        version: 5.6.0
     devDependencies:
       '@types/node':
         specifier: ^26.0.1
@@ -1128,8 +1128,8 @@ packages:
     resolution: {integrity: sha512-34wB/Y7MW7bzjKRjUKTa46I2Z7eV62Rkhva+KkopW7Qvv/OSWBqvkSY7vusOPrNuZcUG3tApvdVgNB8POj3SPw==}
     engines: {node: '>=10'}
 
-  js-yaml@5.5.0:
-    resolution: {integrity: sha512-paNr4LFIFPjeeSmwNYdrb8FafLLG/Cr2Af3GjbsHJ5CxIjH4r0c2emlmRdAtpPAieP1gRVzk6buBbVP5gBMGAg==}
+  js-yaml@5.6.0:
+    resolution: {integrity: sha512-fF1WnlbTX3gxmLf3gjj8qXnXFVMA1E7UcYQeUhI+FwyvAVE5kxaGqJWBIqBVyyxItIGfo3wU3xRzBJxR6iSG1g==}
     hasBin: true
 
   json-schema-traverse@0.4.1:
@@ -2502,7 +2502,7 @@ snapshots:
 
   joycon@3.1.1: {}
 
-  js-yaml@5.5.0:
+  js-yaml@5.6.0:
     dependencies:
       argparse: 3.0.3
 
